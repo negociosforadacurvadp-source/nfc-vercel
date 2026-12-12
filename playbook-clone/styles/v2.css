@@ -4,7 +4,7 @@
 
    Voz: atlética, operacional, scoreboard. Archivo variável
    (wdth 62–125) faz display e corpo com uma família só.
-   Vermelho de marca (#FE063B) em estratégia Committed: carrega
+   Laranja de marca (#FF6A00) em estratégia Committed: carrega
    seções inteiras (placar, CTA final), tinta PRETA sobre o
    vermelho para contraste AA real.
    ============================================================= */
@@ -22,12 +22,12 @@
   --ink-2:       oklch(0.985 0 0 / 0.78);
   --ink-3:       oklch(0.985 0 0 / 0.58);
 
-  --red:         #FE063B;
-  --red-hot:     color-mix(in oklch, #FE063B 86%, white);
-  --red-deep:    color-mix(in oklch, #FE063B 72%, black);
-  --red-tint:    color-mix(in oklch, #FE063B 14%, transparent);
-  --on-red:      oklch(0.16 0.03 12);               /* tinta preta p/ fundos vermelhos */
-  --on-red-soft: oklch(0.16 0.03 12 / 0.78);
+  --red:         #FF6A00;
+  --red-hot:     color-mix(in oklch, #FF6A00 86%, white);
+  --red-deep:    color-mix(in oklch, #FF6A00 72%, black);
+  --red-tint:    color-mix(in oklch, #FF6A00 14%, transparent);
+  --on-red:      oklch(0.16 0.03 45);               /* tinta preta p/ fundos vermelhos */
+  --on-red-soft: oklch(0.16 0.03 45 / 0.78);
 
   --err:         #FF5C7A;
 
@@ -202,7 +202,7 @@ button { font-family: inherit; }
   color: var(--ink);
 }
 .btn-inverse:hover {
-  background: oklch(0.08 0.02 12);
+  background: oklch(0.08 0.02 45);
   transform: translateY(-2px);
   box-shadow: 0 16px 40px -12px oklch(0 0 0 / 0.6);
 }
@@ -507,7 +507,7 @@ button { font-family: inherit; }
 .scoreboard-item {
   min-width: 0;
   padding-inline: clamp(1rem, 2.5vw, 2rem);
-  border-left: 1px solid oklch(0.16 0.03 12 / 0.25);
+  border-left: 1px solid oklch(0.16 0.03 45 / 0.25);
 }
 .scoreboard-item:first-child { border-left: 0; padding-left: 0; }
 
@@ -539,7 +539,7 @@ button { font-family: inherit; }
 }
 @media (max-width: 460px) {
   .scoreboard-grid { grid-template-columns: 1fr; }
-  .scoreboard-item { border-left: 0; padding-left: 0; border-top: 1px solid oklch(0.16 0.03 12 / 0.25); padding-top: 1.5rem; }
+  .scoreboard-item { border-left: 0; padding-left: 0; border-top: 1px solid oklch(0.16 0.03 45 / 0.25); padding-top: 1.5rem; }
   .scoreboard-item:first-child { border-top: 0; padding-top: 0; }
 }
 
