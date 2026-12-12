@@ -4,7 +4,7 @@
 
    Voz: atlética, operacional, scoreboard. Archivo variável
    (wdth 62–125) faz display e corpo com uma família só.
-   Vermelho FSS (#FE063B) em estratégia Committed: carrega
+   Vermelho de marca (#FE063B) em estratégia Committed: carrega
    seções inteiras (placar, CTA final), tinta PRETA sobre o
    vermelho para contraste AA real.
    ============================================================= */
@@ -633,7 +633,7 @@ button { font-family: inherit; }
 }
 
 /* -----------------------------------------------------------
-   Full Sales Flix — prateleira
+   Academy — prateleira
    ----------------------------------------------------------- */
 .flix {
   padding-block: var(--section-y);
@@ -1837,14 +1837,42 @@ body.exit-popup-open .floating-cta {
   .ticker-track { animation: none !important; }
 }
 
-/* 30/11/2026: teclado aberto no celular. A folha do formulario passa a usar so a altura visivel
-   (--fss-vvh/--fss-vvt, do visualViewport: no iPhone a pagina nao encolhe com o teclado) e saem o titulo do
+/* Teclado aberto no celular. A folha do formulario passa a usar so a altura visivel
+   (--pg-vvh/--pg-vvt, do visualViewport: no iPhone a pagina nao encolhe com o teclado) e saem o titulo do
    passo, o aviso "O que acontece agora" e a linha de seguranca, para o campo e o botao caberem.
    Classe .com-teclado posta pelo script no fim do index.html. */
-.modal-backdrop.com-teclado { height: var(--fss-vvh, 100dvh) !important; top: var(--fss-vvt, 0px) !important; bottom: auto !important; }
-.modal-backdrop.com-teclado .modal { max-height: var(--fss-vvh, 100dvh) !important; }
+.modal-backdrop.com-teclado { height: var(--pg-vvh, 100dvh) !important; top: var(--pg-vvt, 0px) !important; bottom: auto !important; }
+.modal-backdrop.com-teclado .modal { max-height: var(--pg-vvh, 100dvh) !important; }
 .modal-backdrop.com-teclado .modal-title,
 .modal-backdrop.com-teclado .info-block,
 .modal-backdrop.com-teclado .form-security { display: none !important; }
 .modal-backdrop.com-teclado .modal-header { padding-top: 0.6rem !important; padding-bottom: 0.5rem !important; }
 .modal-backdrop.com-teclado .form-actions { padding-top: 0.5rem !important; padding-bottom: 0.6rem !important; }
+
+/* -----------------------------------------------------------
+   Template — wordmark de texto e placeholder do vídeo
+   ----------------------------------------------------------- */
+.brand-wordmark {
+  font-weight: 900;
+  font-stretch: 125%;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1;
+}
+.brand-wordmark span { color: var(--red); margin-left: 0.15em; }
+.vsl-placeholder {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg-raise);
+  color: var(--ink-3);
+  font-size: var(--fs-sm, 0.95rem);
+}
+.vsl-placeholder .result-play { position: static; inset: auto; transform: none; }
